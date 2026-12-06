@@ -4,6 +4,10 @@
     "count": 41
   },
   {
+    "name": "SQL",
+    "count": 29
+  },
+  {
     "name": "Graphs",
     "count": 27
   },
@@ -13,10 +17,6 @@
   },
   {
     "name": "Hashing",
-    "count": 22
-  },
-  {
-    "name": "SQL",
     "count": 22
   },
   {
