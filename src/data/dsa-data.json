@@ -1,11 +1,11 @@
 [
   {
-    "name": "Dynammic Programming",
-    "count": 41
+    "name": "Graphs",
+    "count": 45
   },
   {
-    "name": "Graphs",
-    "count": 35
+    "name": "Dynammic Programming",
+    "count": 41
   },
   {
     "name": "SQL",
@@ -80,11 +80,11 @@
     "count": 4
   },
   {
-    "name": "Sorting",
-    "count": 2
+    "name": "Heap",
+    "count": 3
   },
   {
-    "name": "Heap",
+    "name": "Sorting",
     "count": 2
   },
   {
