@@ -44,6 +44,10 @@
     "count": 15
   },
   {
+    "name": "Binary Search",
+    "count": 14
+  },
+  {
     "name": "Sliding Window",
     "count": 12
   },
@@ -61,10 +65,6 @@
   },
   {
     "name": "Intervals",
-    "count": 7
-  },
-  {
-    "name": "Binary Search",
     "count": 7
   },
   {
