@@ -94,5 +94,9 @@
   {
     "name": "Queue",
     "count": 1
+  },
+  {
+    "name": "Priority Queue",
+    "count": 1
   }
 ]
