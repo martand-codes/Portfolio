@@ -56,6 +56,10 @@
     "count": 11
   },
   {
+    "name": "Priority Queue",
+    "count": 11
+  },
+  {
     "name": "Strings",
     "count": 8
   },
@@ -93,10 +97,6 @@
   },
   {
     "name": "Queue",
-    "count": 1
-  },
-  {
-    "name": "Priority Queue",
     "count": 1
   }
 ]
